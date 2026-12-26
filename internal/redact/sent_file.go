@@ -538,7 +538,7 @@ func decodeSentAt(whole []byte) (sentGen, int, error) {
 			if version >= 3 {
 				cat = name()
 			}
-			if bad || end < start || end > math.MaxUint32 || len(b) < 9 {
+			if bad || end < start || uint64(end) > math.MaxUint32 || len(b) < 9 {
 				return sentGen{}, 0, errSentFile
 			}
 			pl = append(pl, sentPlace{start: uint32(start), end: uint32(end), kind: kind, by: by,
