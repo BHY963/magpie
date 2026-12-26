@@ -24,7 +24,7 @@ func ruleChangeTime(info fs.FileInfo) time.Time {
 	if !ok {
 		return time.Time{}
 	}
-	return time.Unix(stat.Ctim.Sec, stat.Ctim.Nsec)
+	return time.Unix(int64(stat.Ctim.Sec), int64(stat.Ctim.Nsec))
 }
 
 func ruleSameFile(a, b fs.FileInfo) bool { return os.SameFile(a, b) }
