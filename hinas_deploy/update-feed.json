@@ -1,0 +1,12 @@
+{
+  "version": "0.1.5300",
+  "notes": "ARMv7 精简版（Hinas / 玩客云）：模型路由中转 + 用量 + 脱敏，无 GUI。详见 ARMV7.md。",
+  "url": "https://github.com/BHY963/magpie/releases/tag/v0.1.5300-armv7",
+  "assets": {
+    "magpie-cli-linux-arm": {
+      "url": "https://github.com/BHY963/magpie/releases/download/v0.1.5300-armv7/magpie-cli-linux-arm",
+      "size": 136118434,
+      "sha256": "1711bf230af94a2705daa61e5cf1c9f3c11f66e75997287657f3909441ff9240"
+    }
+  }
+}
