@@ -321,7 +321,7 @@ func piDesktopU32(n int) int {
 	if n <= 0 {
 		return 0
 	}
-	return min(n, 1<<32-1)
+	return int(min(int64(n), 1<<32-1))
 }
 
 // piDesktopAlias is name cut to the characters PI-Desktop keeps in an
