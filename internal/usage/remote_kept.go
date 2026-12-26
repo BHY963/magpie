@@ -340,7 +340,7 @@ func (raw RemoteDay) kept(a RemoteAnswer, at time.Time) keptDay {
 			*s = remoteLabel(*s)
 		}
 		for _, n := range []*int{&c.Input, &c.Output, &c.CacheRead, &c.CacheWrite, &c.CacheWrite1h, &c.Reasoning, &c.Status, &c.Tries} {
-			*n = min(max(*n, 0), 1<<40)
+			*n = int(min(max(int64(*n), 0), 1<<40))
 		}
 		for _, n := range []*int64{&c.Millis, &c.TTFT, &c.FirstText, &c.Flow} {
 			*n = min(max(*n, 0), 1<<40)
